@@ -1,0 +1,15 @@
+{
+  "info": [
+    {
+      "title": "Rynek Główny w Krakowie",
+      "snippet": "Rynek Główny to centralny plac Starego Miasta w Krakowie.",
+      "url": "https://pl.wikipedia.org/wiki/Rynek_G%C5%82%C3%B3wny_w_Krakowie",
+      "imageUrl": "https://upload.wikimedia.org/rynek.jpg"
+    }
+  ],
+  "fx": {
+    "localCurrency": "PLN",
+    "rates": { "EUR": 0.2365, "USD": 0.2759 },
+    "source": "Frankfurter"
+  }
+}
