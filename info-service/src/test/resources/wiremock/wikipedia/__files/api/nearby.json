@@ -1,0 +1,21 @@
+{
+  "query": {
+    "pages": [
+      {
+        "pageid": 1,
+        "title": "Rynek Główny w Krakowie",
+        "index": 1,
+        "extract": "Rynek Główny to centralny plac Starego Miasta w Krakowie.",
+        "fullurl": "https://pl.wikipedia.org/wiki/Rynek_G%C5%82%C3%B3wny_w_Krakowie",
+        "thumbnail": { "source": "https://upload.wikimedia.org/rynek.jpg", "width": 400, "height": 300 }
+      },
+      {
+        "pageid": 2,
+        "title": "Sukiennice",
+        "index": 2,
+        "extract": "Sukiennice to dawna hala targowa na środku Rynku.",
+        "fullurl": "https://pl.wikipedia.org/wiki/Sukiennice"
+      }
+    ]
+  }
+}

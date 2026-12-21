@@ -1,0 +1,37 @@
+services:
+
+  gateway-service:
+    build:
+      context: .
+      args:
+        SERVICE: gateway-service
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_CLOUD_OPENFEIGN_CLIENT_CONFIG_CITY_URL: http://city-service:8081
+      SPRING_CLOUD_OPENFEIGN_CLIENT_CONFIG_WEATHER_URL: http://weather-service:8082
+      SPRING_CLOUD_OPENFEIGN_CLIENT_CONFIG_INFO_URL: http://info-service:8083
+    depends_on:
+      - city-service
+      - weather-service
+      - info-service
+
+  city-service:
+    build:
+      context: .
+      args:
+        SERVICE: city-service
+
+  weather-service:
+    build:
+      context: .
+      args:
+        SERVICE: weather-service
+    environment:
+      WEATHER_API_KEY: ${WEATHER_API_KEY}
+
+  info-service:
+    build:
+      context: .
+      args:
+        SERVICE: info-service
